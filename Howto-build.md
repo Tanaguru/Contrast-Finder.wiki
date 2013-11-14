@@ -1,11 +1,11 @@
 Tested on Linux Ubuntu 12.04 LTS
 
-# Prerequesites
+## Prerequesites
 
 * Tomcat
 * Maven
 
-# Howto actually build
+## Howto actually build
 
     git clone https://github.com/Tanaguru/Contrast-Finder.git
     cd Contrast-finder
