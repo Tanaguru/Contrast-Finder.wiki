@@ -42,11 +42,9 @@ Old details about the contrast ratio :
 
 * http://www.w3.org/TR/WCAG20/relative-luminance.xml
 
-###  The algorythms 
+###  The algorithms
 
-The first, "valid colors" is based on the HSV (hue, saturation, value) color's components. We modified each component until found a valid color. The result is a wide range of colors.
-This algorythm is very helpful if you are not sure about the hue of your initial color.
+The first one, "valid colors" is based on the HSV (hue, saturation, value) color's components. We modifie each component until find a valid contrast. The result is a wide range of colors.
+This algorithm is very helpful if you are not sure about the hue of your initial color.
 
-But, if you want to use your initial color, you could use ..
-
-The second, "valid colors and very closed to initial color" is based on the RGB (red, green, blue) color's components. We modified in this case one by one each components (0 to 255). The result is a list of color close to the original color. The target is to have a valid color with a contrast the most possible close to your selected ratio (At the 0.001 range). 
+The second one, "valid colors and very close to initial color" is based on the RGB (red, green, blue) color's components. We modifie in this case one by one each components (0 to 255). The result is a list of color close to the original color. The target is to have a valid color with a contrast the most possible close to your selected ratio (At the 0.001 range). 
