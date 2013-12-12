@@ -12,6 +12,8 @@ All tools just tell you whether the contrast is good or not, which is fine... bu
 
 ## Howto use
 
+[[Howto use]]
+
 ## Other tools
 
 [[Other contrast tools]]
