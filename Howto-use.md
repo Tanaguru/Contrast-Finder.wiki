@@ -13,19 +13,16 @@ The user interface is very simple ! We want to provide users a simple experiment
 So, the interface is just a form, with only five fields.
 
 1. The foreground
-
 It is the text color. You can fill this field with an hexadecimal value.
 i.e. #AABBCC color (Note that #ABC work also, we complete automatically the field with #AABBCC)
 You can use this field also without the '#'character, so FFF or FFFFFF works perfectly !
 On the right of the field, you can see a preview of the color.
 
 2. The background
-
 It is the background color.
 This field work as the foreground field.
 
 3. Component to edit
-
 It is either the foreground or the background. Default is the foreground.
 The component you choose will be modified until we founded a valid color.
 The other color won't change.
