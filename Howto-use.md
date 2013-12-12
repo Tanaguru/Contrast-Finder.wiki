@@ -32,7 +32,7 @@ The other color won't change.
 
 ###  The ratio
 
-Three possible values 3, 4.5, 7.
+Three possible values 3, 4.5 and 7.
 
 Old details about the contrast ratio :
 
