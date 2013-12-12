@@ -27,18 +27,20 @@ This field work as the foreground field.
 ###  Component to edit
 
 It is either the foreground or the background. Default is the foreground.
-The component you choose will be modified until we founded a valid color.
+The component you choose will be modified until we find a valid color.
 The other color won't change.
 
 ###  The ratio
 
-If you don't know the signification of each ratio (3, 4.5, 7) and you can not choose the contrast, see the explanations on this websites :
+Three possible values 3, 4.5, 7.
 
-http://www.w3.org/TR/WCAG20/#visual-audio-contrast-contrast
+Old details about the contrast ratio :
 
-http://www.w3.org/TR/WCAG20/#contrast-ratiodef
+* http://www.w3.org/TR/WCAG20/#visual-audio-contrast-contrast
 
-http://www.w3.org/TR/WCAG20/relative-luminance.xml
+* http://www.w3.org/TR/WCAG20/#contrast-ratiodef
+
+* http://www.w3.org/TR/WCAG20/relative-luminance.xml
 
 ###  The algorythms 
 
