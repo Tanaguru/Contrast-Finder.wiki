@@ -13,6 +13,7 @@ The user interface is very simple ! We want to provide users a simple experiment
 So, the interface is just a form, with only five fields.
 
 * The foreground
+
 It is the text color. You can fill this field with an hexadecimal value.
 i.e. #AABBCC color (Note that #ABC work also, we complete automatically the field with #AABBCC)
 You can use this field also without the '#'character, so FFF or FFFFFF works perfectly !
