@@ -25,3 +25,6 @@ This field work as the foreground field.
 3. Component to edit
 It is either the foreground or the background. Default is the foreground.
 The component you choose will be modified until we founded a valid color.
+The other color won't change.
+
+4. The ratio
