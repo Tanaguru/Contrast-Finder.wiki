@@ -47,4 +47,4 @@ This algorythm is very helpful if you are not sure about the hue of your initial
 
 But, if you want to use your initial color, you could use ..
 
-The second, "valid colors and very closed to initial color" is based on the RGB (red, green, blue) color's components. We modified in this case one by one the component (0 to 255). The result is a list of color close to the original color. The target is to have a valid color with a contrast the most possible close to your selected ratio (At the 0.001 range). 
+The second, "valid colors and very closed to initial color" is based on the RGB (red, green, blue) color's components. We modified in this case one by one each components (0 to 255). The result is a list of color close to the original color. The target is to have a valid color with a contrast the most possible close to your selected ratio (At the 0.001 range). 
