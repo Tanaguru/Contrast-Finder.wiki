@@ -35,5 +35,7 @@ The other color won't change.
 If you don't know the signification of each ratio (3, 4.5, 7) and you can not choose the contrast, see the explanations on this websites :
 
 http://www.w3.org/TR/WCAG20/#visual-audio-contrast-contrast
+
 http://www.w3.org/TR/WCAG20/#contrast-ratiodef
+
 http://www.w3.org/TR/WCAG20/relative-luminance.xml
