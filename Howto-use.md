@@ -31,3 +31,8 @@ The component you choose will be modified until we founded a valid color.
 The other color won't change.
 
 * The ratio
+
+If you don't know the signification of each ratio (3, 4.5, 7) and you can not choose the contrast, see the explanations on this websites :
+1. http://www.w3.org/TR/WCAG20/#visual-audio-contrast-contrast
+2. http://www.w3.org/TR/WCAG20/#contrast-ratiodef
+3. http://www.w3.org/TR/WCAG20/relative-luminance.xml
