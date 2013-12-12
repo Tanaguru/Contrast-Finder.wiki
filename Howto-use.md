@@ -2,35 +2,35 @@
 
 There are lot of tools to find a good contrast on the web, but no one to suggest valid contrasts.
 
-Tanaguru Contrast Finder is a tool which compute the contrast between two colors (a background and a foreground) and check if the contrast is valid.
+Tanaguru Contrast Finder is a tool which computes the contrast between two colors (background, foreground) and checks if the contrast is valid.
 
-When the contrast is not valid, the main target is to suggest for webdesigners, professionals e-accessibility or others some correct color contrasts.
+Contrast finder is design to be used by webdesigner, webdeveloppers or e-accessibility professionals.
+
+When the contrast is not valid, the main target is to suggest some correct colors contrasts.
 
 ## How to use this tool ?
 
-The user interface is very simple ! We want to provide users a simple experiment.
+The interface is just a form, with only five fields.
 
-So, the interface is just a form, with only five fields.
-
-* The foreground
+###   The foreground
 
 It is the text color. You can fill this field with an hexadecimal value.
-i.e. #AABBCC color (Note that #ABC work also, we complete automatically the field with #AABBCC)
+i.e. #AABBCC color (Note that #ABC works also, we automatically complete the field with #AABBCC)
 You can use this field also without the '#'character, so FFF or FFFFFF works perfectly !
 On the right of the field, you can see a preview of the color.
 
-* The background
+###   The background
 
 It is the background color.
 This field work as the foreground field.
 
-* Component to edit
+###  Component to edit
 
 It is either the foreground or the background. Default is the foreground.
 The component you choose will be modified until we founded a valid color.
 The other color won't change.
 
-* The ratio
+###  The ratio
 
 If you don't know the signification of each ratio (3, 4.5, 7) and you can not choose the contrast, see the explanations on this websites :
 
@@ -40,7 +40,7 @@ http://www.w3.org/TR/WCAG20/#contrast-ratiodef
 
 http://www.w3.org/TR/WCAG20/relative-luminance.xml
 
-* The algorythms 
+###  The algorythms 
 
 The first, "valid colors" is based on the HSV (hue, saturation, value) color's components. We modified each component until found a valid color. The result is a wide range of colors.
 This algorythm is very helpful if you are not sure about the hue of your initial color.
