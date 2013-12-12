@@ -20,10 +20,12 @@ You can use this field also without the '#'character, so FFF or FFFFFF works per
 On the right of the field, you can see a preview of the color.
 
 * The background
+
 It is the background color.
 This field work as the foreground field.
 
 * Component to edit
+
 It is either the foreground or the background. Default is the foreground.
 The component you choose will be modified until we founded a valid color.
 The other color won't change.
