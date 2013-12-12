@@ -10,6 +10,8 @@ All tools just tell you whether the contrast is good or not, which is fine... bu
 
 [[Howto build]]
 
+## Howto use
+
 ## Other tools
 
 [[Other contrast tools]]
