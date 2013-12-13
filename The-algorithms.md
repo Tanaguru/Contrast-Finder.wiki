@@ -1,12 +1,12 @@
 ## Valid colors
 
-It is based on the HSV (hue, saturation, value) color's components. We modifie each component until find a valid contrast. 
+It is based on the HSV (hue, saturation, value) color's components. Each component is modified until a valid contrast is found. 
 
 Subjectively and after many tests, we have identified one constraint : the hue, saturation and brightness step in one loop. We have decided that a step is 10 percent for each component. 
 
-The hue must be betwwen 0 and 360. The saturation and brightness between 0 and 100 percent.
+The hue value range from 0 to 360. The saturation and brightness range from 0 to 100 percent.
 
-For example : a color with this components : Hue (36), Saturation (32%), Brightness (45%), can modifie to obtain : Hue (72), Saturation (42%), Brightness (55%) or Hue (0), Saturation (22%), Brightness (35%), etc.
+For example : a color with this components : Hue (36), Saturation (32%), Brightness (45%), can be modifie to obtain : Hue (72), Saturation (42%), Brightness (55%) or Hue (0), Saturation (22%), Brightness (35%), etc.
 
 Then, we test the contrast between each modified with the no change color. If the contrast is valid, the modified color is given on the results table.
 
