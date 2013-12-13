@@ -5,17 +5,29 @@ The hue value ranges from 0 to 360. The saturation and brightness range from 0 t
 
 Every component is modified of more or less 10 percent.
 
+```java
 while (hue < 360 && hue > 0) {
-
+   hue += 10%
    while (saturation < 100 && saturation > 0) {
-
+           saturation +-= 10%
       while (brightness < 100 && brightness > 0) {
-
+              brightness +-= 10%
+              testColor()
     }
-
   }
 
+   hue -= 10%
+   while (saturation < 100 && saturation > 0) {
+           saturation +-= 10%
+      while (brightness < 100 && brightness > 0) {
+              brightness +-= 10%
+              testColor()
+    }
+  }
 }
+
+
+```
 
 
 Each component is modified until a valid contrast is found. 
