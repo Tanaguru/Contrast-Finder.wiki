@@ -4,7 +4,7 @@ There are lot of tools to find a good contrast on the web, but no one to suggest
 
 Tanaguru Contrast Finder is a tool which computes the contrast between two colors (background, foreground) and checks if the contrast is valid.
 
-Contrast finder is design to be used by webdesigner, webdeveloppers or e-accessibility professionals.
+Contrast finder is designed to be used by webdesigner, webdeveloppers or e-accessibility professionals.
 
 When the contrast is not valid, the main target is to suggest some correct colors contrasts.
 
