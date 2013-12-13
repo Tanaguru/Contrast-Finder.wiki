@@ -12,3 +12,12 @@ Then, we test the contrast between each modified with the no change color. If th
 
 
 ## Valid colors and very close to initial color
+
+It is based on the RGB (red, green, blue) color's components. We modified each component until find a valid contrast. Like the first algorithm, we modifie each component until find a valid contrast.
+
+The red, green and blue values must be betwwen 0 and 255.
+
+For this algorithm, after many tests, we have identified several constraints :
+* The component's step in one loop. We have decided that a step is one by one for each component.
+* The max move for one component. We have decided to limit the maximum move 60.
+* The hue bounder. Its target is to limit the hue. If you color to modifie is blue, we don't want to suggest a green.
