@@ -10,7 +10,7 @@ When the contrast is not valid, the main target is to suggest some correct color
 
 ## How to use this tool ?
 
-The interface is just a form, with only five fields.
+The interface is a form, with five fields.
 
 ###   The foreground
 
