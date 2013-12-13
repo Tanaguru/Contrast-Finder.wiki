@@ -13,41 +13,35 @@ Color computeHsvColor(Color initialColor, Color keptColor) {
   while (modifiedColor.getHue() < 360 && modifiedColor.getHue() > 0) {
      modifiedColor.setHue += 10%
      while (modifiedColor.getSaturation() < 100 && modifiedColor.getSaturation() > 0) {
-             changeSaturation(modifiedColor, true);
-             changeSaturation(modifiedColor, false);
+             varySaturationAndTestColor(modifiedColor, +10%);
+             varySaturationAndTestColor(modifiedColor, -10%);
         while (modifiedColor.getBrightness() < 100 && modifiedColor.getBrightness() > 0) {
-                changeBrightness(modifiedColor, true);
-                changeBrightness(modifiedColor, false);
+                changeBrightness(modifiedColor, +10%);
+                changeBrightness(modifiedColor, -10%);
         }
      }
 
      modifiedColor.setHue -= 10%
      while (modifiedColor.getSaturation() < 100 && modifiedColor.getSaturation() > 0) {
-             changeSaturation(modifiedColor, true);
-             changeSaturation(modifiedColor, false);
+             changeSaturation(modifiedColor, +10%);
+             changeSaturation(modifiedColor, -10%);
         while (modifiedColor.getBrightness() < 100 && modifiedColor.getBrightness() > 0) {
-                changeBrightness(modifiedColor, true);
-                changeBrightness(modifiedColor, false);
+                changeBrightness(modifiedColor, +10%);
+                changeBrightness(modifiedColor, -10%);
         }
      }
   }
   return (modifiedColor);
 }
 
-Color changeSaturation(Color modifiedColor, boolean increment) {
-  if (increment)
-     modifiedColor.setSaturation() += 10%;
-  else
-     modifiedColor.setSaturation() -= 10%;
+Color changeSaturation(Color modifiedColor, int variation) {
+  modifiedColor.setSaturation(variation);
   testContrast(modifiedColor, keptColor);
   return modifiedColor;
 }
 
-Color changeBrightness(Color modifiedColor, boolean increment) {
-  if (increment)
-     modifiedColor.setBrightness() += 10%;
-  else
-     modifiedColor.setBrightness() -= 10%;
+Color changeBrightness(Color modifiedColor, int variation) {
+  modifiedColor.setBrightness(variation);
   testContrast(modifiedColor, keptColor);
   return modifiedColor;
 }
