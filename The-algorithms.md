@@ -20,6 +20,16 @@ Color computeHsvColor(Color initialColor, Color keptColor) {
                 changeBrightness(modifiedColor, false);
         }
      }
+
+     hue -= 10%
+     while (saturation < 100 && saturation > 0) {
+             changeSaturation(modifiedColor, true);
+             changeSaturation(modifiedColor, false);
+        while (brightness < 100 && brightness > 0) {
+                changeBrightness(modifiedColor, true);
+                changeBrightness(modifiedColor, false);
+        }
+     }
   }
 }
 
