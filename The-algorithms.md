@@ -50,14 +50,14 @@ Color varyBrightnessAndTestColor(Color modifiedColor, int variation) {
 
 Each component is modified until a valid contrast is found. 
 
-For example : a color with this components : Hue (36), Saturation (32%), Brightness (45%), can be modifie to obtain : Hue (72), Saturation (42%), Brightness (55%) or Hue (0), Saturation (22%), Brightness (35%), etc.
+For example : a color with this components : Hue (36), Saturation (32%), Brightness (45%), can be modify to obtain : Hue (72), Saturation (42%), Brightness (55%) or Hue (0), Saturation (22%), Brightness (35%), etc.
 
 Then, we test the contrast between each modified with the no change color. If the contrast is valid, the modified color is given in the results table.
 
 
 ## Valid colors and very close to initial color
 
-It is based on the RGB (red, green, blue) color's components. We modified each component until find a valid contrast. Like the first algorithm, we modifie each component until find a valid contrast.
+It is based on the RGB (red, green, blue) color's components. Like the first algorithm, each component is modified until find a valid contrast.
 
 The red, green and blue values must be betwwen 0 and 255.
 
