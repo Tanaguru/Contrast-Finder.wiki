@@ -64,7 +64,7 @@ The red, green and blue values must be betwwen 0 and 255.
 For this algorithm, the principle is the same that the first algorithm. However, after many tests, we have identified more several constraints :
 * The component's step in one loop. We have decided that a step is one by one for each component.
 * The max move for one component. We have decided to limit the maximum move 60.
-* The hue bounder 5%. Its target is to limit the hue. If you color to modifie is blue, we don't want to suggest a green.
+* The hue bounder 5%. Its aim is to limit the hue. If you color to modifie is blue, we don't want to suggest a green.
 * The maximum coefficient. Its target is to limit de contrast ratio. If you want a ratio 4.5, we want to suggest the best ratio at the 0.001 range.
 
 For example : an initial color with this components : Red (35), Green (74), Blue (87) is limited between : Red (0-95), Green (14-134), Blue (27-147). The initial color's hue is 194. The hue bounder will limit the result's hue between  146 and 212 (194 +- 5%). In this example, the initial color is the foreground and its background is black, the contrast ratio is 2.1886. If you want a ratio 3, the maximum coefficient limit the result between 3 and 3.001.
