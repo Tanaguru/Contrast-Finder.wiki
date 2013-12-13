@@ -48,3 +48,5 @@ The first one is "valid colors". The result is a wide range of colors.
 This algorithm is very helpful if you are not sure about the hue of your initial color.
 
 The second one is "valid colors and very close to initial color". The result is a list of color close to the original color. The target is to have a valid color with a contrast the most possible close to your selected ratio (At the 0.001 range). 
+
+More informations about [[The algorithms]] here.
