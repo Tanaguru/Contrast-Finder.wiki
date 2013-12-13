@@ -17,16 +17,16 @@ The interface is a form, with five fields.
 It is the text color. You can fill in this field with an hexadecimal value.
 i.e. #AABBCC color (Note that #ABC works also, we automatically complete the field with #AABBCC).
 You can also use this field without the '#'character, so FFF or FFFFFF works perfectly.
-On the right of the field, you can see a preview of the color.
+The input value is then previewed on the right of the field.
 
 ###   The background
 
 It is the background color.
-This field work as the foreground fields.
+This field works as the foreground fields.
 
 ###  Component to edit
 
-It is either the foreground or the background. Default is the foreground.
+It is either the foreground or the background. Default is foreground.
 The component you choose will be modified until we find a valid color.
 The other color won't change.
 
@@ -34,7 +34,7 @@ The other color won't change.
 
 Three possible values 3, 4.5 and 7.
 
-Old details about the contrast ratio :
+All details about the contrast ratio :
 
 * http://www.w3.org/TR/WCAG20/#visual-audio-contrast-contrast
 
