@@ -31,6 +31,7 @@ Color computeHsvColor(Color initialColor, Color keptColor) {
         }
      }
   }
+  return (modifiedColor);
 }
 
 Color changeSaturation(Color modifiedColor, boolean increment) {
