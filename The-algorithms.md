@@ -13,14 +13,33 @@ Color computeHsvColor(Color initialColor, Color keptColor) {
   while (hue < 360 && hue > 0) {
      hue += 10%
      while (saturation < 100 && saturation > 0) {
-             saturation +-= 10%
+             changeSaturation(modifiedColor, true);
+             changeSaturation(modifiedColor, false);
         while (brightness < 100 && brightness > 0) {
-                brightness +-= 10%
-                testContrast()
-      }
-    }
+                changeBrightness(modifiedColor, true);
+                changeBrightness(modifiedColor, false);
+        }
+     }
   }
+}
 
+Color changeSaturation(Color modifiedColor, boolean increment) {
+  if (increment)
+     modifiedColor.setSaturation() += 10%;
+  else
+     modifiedColor.setSaturation() -= 10%;
+  testContrast();
+  return modifiedColor;
+}
+
+Color changeBrightness(Color modifiedColor, boolean increment) {
+  if (increment)
+     modifiedColor.setBrightness() += 10%;
+  else
+     modifiedColor.setBrightness() -= 10%;
+  testContrast();
+  return modifiedColor;
+}
 ```
 
 
