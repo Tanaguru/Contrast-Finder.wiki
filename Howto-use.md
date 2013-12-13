@@ -14,15 +14,15 @@ The interface is a form, with five fields.
 
 ###   The foreground
 
-It is the text color. You can fill this field with an hexadecimal value.
+It is the text color. You can fill in this field with an hexadecimal value.
 i.e. #AABBCC color (Note that #ABC works also, we automatically complete the field with #AABBCC).
-You can use this field also without the '#'character, so FFF or FFFFFF works perfectly.
+You can also use this field without the '#'character, so FFF or FFFFFF works perfectly.
 On the right of the field, you can see a preview of the color.
 
 ###   The background
 
 It is the background color.
-This field work as the foreground field.
+This field work as the foreground fields.
 
 ###  Component to edit
 
