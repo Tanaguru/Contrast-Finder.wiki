@@ -52,7 +52,7 @@ Each component is modified until a valid contrast is found.
 
 For example : a color with this components : Hue (36), Saturation (32%), Brightness (45%), can be modifie to obtain : Hue (72), Saturation (42%), Brightness (55%) or Hue (0), Saturation (22%), Brightness (35%), etc.
 
-Then, we test the contrast between each modified with the no change color. If the contrast is valid, the modified color is given on the results table.
+Then, we test the contrast between each modified with the no change color. If the contrast is valid, the modified color is given in the results table.
 
 
 ## Valid colors and very close to initial color
