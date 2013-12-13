@@ -22,10 +22,10 @@ Color computeHsvColor(Color initialColor, Color keptColor) {
      }
 
      modifiedColor.setHue -= 10%
-     while (saturation < 100 && saturation > 0) {
+     while (modifiedColor.getSaturation() < 100 && modifiedColor.getSaturation() > 0) {
              changeSaturation(modifiedColor, true);
              changeSaturation(modifiedColor, false);
-        while (brightness < 100 && brightness > 0) {
+        while (modifiedColor.getBrightness() < 100 && modifiedColor.getBrightness() > 0) {
                 changeBrightness(modifiedColor, true);
                 changeBrightness(modifiedColor, false);
         }
