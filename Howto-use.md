@@ -16,7 +16,7 @@ The interface is a form, with five fields.
 
 It is the text color. You can fill this field with an hexadecimal value.
 i.e. #AABBCC color (Note that #ABC works also, we automatically complete the field with #AABBCC).
-You can use this field also without the '#'character, so FFF or FFFFFF works perfectly !
+You can use this field also without the '#'character, so FFF or FFFFFF works perfectly.
 On the right of the field, you can see a preview of the color.
 
 ###   The background
