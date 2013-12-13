@@ -16,31 +16,31 @@ Color computeHsvColor(Color initialColor, Color keptColor) {
              varySaturationAndTestColor(modifiedColor, +10%);
              varySaturationAndTestColor(modifiedColor, -10%);
         while (modifiedColor.getBrightness() < 100 && modifiedColor.getBrightness() > 0) {
-                changeBrightness(modifiedColor, +10%);
-                changeBrightness(modifiedColor, -10%);
+                varyBrightnessAndTestColor(modifiedColor, +10%);
+                varyBrightnessAndTestColor(modifiedColor, -10%);
         }
      }
 
      modifiedColor.setHue -= 10%
      while (modifiedColor.getSaturation() < 100 && modifiedColor.getSaturation() > 0) {
-             changeSaturation(modifiedColor, +10%);
-             changeSaturation(modifiedColor, -10%);
+             varySaturationAndTestColor(modifiedColor, +10%);
+             varySaturationAndTestColor(modifiedColor, -10%);
         while (modifiedColor.getBrightness() < 100 && modifiedColor.getBrightness() > 0) {
-                changeBrightness(modifiedColor, +10%);
-                changeBrightness(modifiedColor, -10%);
+                varyBrightnessAndTestColor(modifiedColor, +10%);
+                varyBrightnessAndTestColor(modifiedColor, -10%);
         }
      }
   }
   return (modifiedColor);
 }
 
-Color changeSaturation(Color modifiedColor, int variation) {
+Color varySaturationAndTestColor(Color modifiedColor, int variation) {
   modifiedColor.setSaturation(variation);
   testContrast(modifiedColor, keptColor);
   return modifiedColor;
 }
 
-Color changeBrightness(Color modifiedColor, int variation) {
+Color varyBrightnessAndTestColor(Color modifiedColor, int variation) {
   modifiedColor.setBrightness(variation);
   testContrast(modifiedColor, keptColor);
   return modifiedColor;
