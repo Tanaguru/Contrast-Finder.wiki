@@ -65,6 +65,6 @@ For this algorithm, the principle is similar to the first one. After many tests,
 * The component's step in one loop. We have decided to step the component values one by one.
 * The max shift for one component. We have decided to limit the maximum shift to 60.
 * The hue bounder, set to 5%. Its aim is to limit the hue. If the initial color (to modify) is blue, we don't want to suggest a green, so we stay close to the initial hue.
-* The maximum coefficient. Its target is to limit the contrast ratio. For instance, if the selected ratio is 4.5, we want color that are 4.5 + this maximum coefficient. The value we chose is 0.0001 (thus a color must have a ratio between 4.5 and 4.5001, which is very very closed, but also what we want).
+* The maximum coefficient. Its target is to limit the contrast ratio. For instance, if the selected ratio is 4.5, we want color that are 4.5 + this maximum coefficient. The value we chose is 0.001 (thus a color must have a ratio between 4.5 and 4.501, which is very very closed, but also what we want).
 
 For example : an initial color with this components : Red (35), Green (74), Blue (87) is limited between : Red (0-95), Green (14-134), Blue (27-147). The initial color's hue is 194. The hue bounder will limit the result's hue between  146 and 212 (194 +- 5%). In this example, the initial color is the foreground and its background is black, the contrast ratio is 2.1886. If you want a ratio 3, the maximum coefficient limit the result between 3 and 3.001.
