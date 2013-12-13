@@ -13,11 +13,11 @@ Color computeHsvColor(Color initialColor, Color keptColor) {
   while (modifiedColor.getHue() < 360 && modifiedColor.getHue() > 0) {
      modifiedColor.setHue += 10%
      while (modifiedColor.getSaturation() < 100 && modifiedColor.getSaturation() > 0) {
-             modifiedColor = changeSaturation(modifiedColor, true);
-             modifiedColor = changeSaturation(modifiedColor, false);
+             changeSaturation(modifiedColor, true);
+             changeSaturation(modifiedColor, false);
         while (modifiedColor.getBrightness() < 100 && modifiedColor.getBrightness() > 0) {
-                modifiedColor = changeBrightness(modifiedColor, true);
-                modifiedColor = changeBrightness(modifiedColor, false);
+                changeBrightness(modifiedColor, true);
+                changeBrightness(modifiedColor, false);
         }
      }
 
@@ -26,8 +26,8 @@ Color computeHsvColor(Color initialColor, Color keptColor) {
              modifiedColor = changeSaturation(modifiedColor, true);
              modifiedColor = changeSaturation(modifiedColor, false);
         while (modifiedColor.getBrightness() < 100 && modifiedColor.getBrightness() > 0) {
-                modifiedColor = changeBrightness(modifiedColor, true);
-                modifiedColor = changeBrightness(modifiedColor, false);
+                changeBrightness(modifiedColor, true);
+                changeBrightness(modifiedColor, false);
         }
      }
   }
