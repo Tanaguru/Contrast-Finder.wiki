@@ -10,4 +10,5 @@ Other contrast tools (which are actually good, but it appears we don't them)
 * http://contrastchecker.com/
 * http://leaverou.github.io/contrast-ratio
 * http://juicystudio.com/services/luminositycontrastratio.php
+* http://vanisoft.pl/~lopuszanski/public/colors/
 
